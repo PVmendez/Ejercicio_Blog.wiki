@@ -1,3 +1,3 @@
 [Inspiracion diseño!
-](https://dribbble.com/)
+](https://www.dwinawan.com/blog)
 
